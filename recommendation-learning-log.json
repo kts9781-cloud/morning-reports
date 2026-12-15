@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at_kst": "2026-12-15T06:34:30+09:00",
+  "updated_at_kst": "2026-12-16T06:35:45+09:00",
   "field_definitions": {
     "report_date": "보고일",
     "stock_code": "종목코드",
@@ -1766,6 +1766,18 @@
       "sources": [
         "네이버페이 증권 국내 일별 OHLC",
         "daily-briefing-20261214.html"
+      ]
+    },
+    {
+      "report_date": "2026-12-16",
+      "published_prediction_count": 0,
+      "decision": "오늘은 추천 없음 — 현금 관망",
+      "reason": "장 시작 전 당일 시가·호가·실시간 수급 검증 불가, 미국 추가 긴축 우려·엔비디아 52주 최저·전날 KOSPI 급락 및 30건 보정 표본 부족으로 75점/60%/손익비 1.5 문턱 동시 검증 불가",
+      "prior_formal_recommendation_count": 0,
+      "prior_watchlist_observations": [],
+      "sources": [
+        "네이버페이 증권 국내 일별 OHLC",
+        "daily-briefing-20261215.html"
       ]
     }
   ]
