@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at_kst": "2026-12-20T06:33:48+09:00",
+  "updated_at_kst": "2026-12-21T06:34:37+09:00",
   "field_definitions": {
     "report_date": "보고일",
     "stock_code": "종목코드",
@@ -1826,6 +1826,18 @@
       "sources": [
         "네이버페이 증권 국내 일별 OHLC",
         "daily-briefing-20261219.html"
+      ]
+    },
+    {
+      "report_date": "2026-12-21",
+      "published_prediction_count": 0,
+      "decision": "오늘은 추천 없음 — 현금 관망",
+      "reason": "06:30 KST 장 시작 전으로 당일 시가·호가·외국인·기관 수급 검증 불가, 미국 기술주 상승과 마이크론 약세 및 중동 해상 위험이 엇갈리고 30건 보정 표본이 부족해 75점/60%/손익비 1.5 문턱 동시 검증 불가",
+      "prior_formal_recommendation_count": 0,
+      "prior_watchlist_observations": [],
+      "sources": [
+        "네이버페이 증권 국내 일별 OHLC",
+        "daily-briefing-20261220.html"
       ]
     }
   ]
