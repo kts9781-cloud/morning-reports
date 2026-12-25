@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at_kst": "2026-12-25T06:35:06+09:00",
+  "updated_at_kst": "2026-12-26T06:35:38+09:00",
   "field_definitions": {
     "report_date": "보고일",
     "stock_code": "종목코드",
@@ -1886,6 +1886,18 @@
       "sources": [
         "네이버페이 증권 국내 일별 OHLC",
         "daily-briefing-20261224.html"
+      ]
+    },
+    {
+      "report_date": "2026-12-26",
+      "published_prediction_count": 0,
+      "decision": "오늘은 추천 없음 — 현금 관망",
+      "reason": "토요일 한국거래소 휴장으로 당일 시가 진입이 불가능하고 공식 추천 보정 표본 30건 미만이어서 75점/60%/손익비 1.5 문턱 동시 검증 불가",
+      "prior_formal_recommendation_count": 0,
+      "prior_watchlist_observations": [],
+      "sources": [
+        "네이버페이 증권 국내 일별 OHLC",
+        "daily-briefing-20261225.html"
       ]
     }
   ]
